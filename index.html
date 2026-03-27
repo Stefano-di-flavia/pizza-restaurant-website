@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ristorante Delizie Italiane</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Delizie Italiane</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="seconda_pagina/chi-siamo.html">Chi Siamo</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contatti">Prenota</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <div class="hero">
+            <h1>Il Gusto della Tradizione</h1>
+            <p>Le migliori pizze cotte nel forno a legna</p>
+            <a href="#menu" class="btn">Guarda il Menu</a>
+        </div>
+    </header>
+
+    <section id="menu">
+        <h2>Le Nostre Pizze</h2>
+        <p class="subtitle">Questo sito è stato realizzato come esempio di progetto per mostrare le mie capacità nello sviluppo di siti web. Le immagini presenti sono prese da fonti online e utilizzate esclusivamente a scopo dimostrativo.</p>
+        
+        <div class="pizza-grid">
+            
+            <div class="pizza-item">
+                <div class="pizza-image-container">
+                    <img src="immagini/marghe.jpg" alt="Pizza Margherita" class="pizza-image">
+                </div>
+                <div class="pizza-info">
+                    <h3>Pizza Margherita</h3>
+                    <p>Pomodoro S. Marzano, mozzarella di bufala campana DOP, basilico e olio EVO.</p>
+                    <span class="price">€8.00</span>
+                </div>
+            </div>
+
+            <div class="pizza-item">
+                <div class="pizza-image-container">
+                    <img src="immagini/diavola.jpg" alt="Pizza alla Diavola" class="pizza-image">
+                </div>
+                <div class="pizza-info">
+                    <h3>Pizza alla Diavola</h3>
+                    <p>Pomodoro, mozzarella, salame piccante calabrese e peperoncino.</p>
+                    <span class="price">€10.00</span>
+                </div>
+            </div>
+
+            <div class="pizza-item">
+                <div class="pizza-image-container">
+                    <img src="immagini/pistacchiosa.jpg" alt="Pizza Pistacchiosa" class="pizza-image">
+                </div>
+                <div class="pizza-info">
+                    <h3>Pizza Pistacchiosa</h3>
+                    <p>Base bianca, mozzarella, pesto di pistacchio, mortadella e granella.</p>
+                    <span class="price">€13.00</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contatti">
+        <h2>Prenota un Tavolo</h2>
+        <form id="booking-form">
+            <input type="text" id="nome" placeholder="Il tuo Nome" required>
+            <input type="email" id="email" placeholder="La tua Email" required>
+            <input type="tel" id="telefono" placeholder="Il tuo Numero di Telefono" required>
+            <input type="date" id="data" required>
+            <button type="submit">Invia Prenotazione</button>
+        </form>
+        <div id="messaggio"></div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>Delizie Italiane</h3>
+                <p>La vera pizza napoletana nel cuore della città.</p>
+            </div>
+            <div class="footer-info">
+                <h4>Contatti</h4>
+                <p>📍 Via Roma 123, 00100 Palermo</p>
+                <p>📞 +39 333 000 0000</p>
+                <p>✉️ info@delizieitaliane.it</p>
+            </div>
+            <div class="footer-info">
+                <h4>Orari</h4>
+                <p>Lun - Ven: 19:00 - 00:00</p>
+                <p>Sab - Dom: 12:30 - 15:00 / 19:00 - 01:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Delizie Italiane - Tutti i diritti riservati</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
